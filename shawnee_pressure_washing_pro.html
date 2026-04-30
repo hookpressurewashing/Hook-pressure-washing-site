@@ -1,0 +1,150 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shawnee Pressure Washing</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#0f172a;
+color:#e5e7eb;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1400&q=80');
+background-size:cover;
+background-position:center;
+padding:80px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:42px;
+margin:0;
+}
+
+.hero p{
+font-size:18px;
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:12px 20px;
+background:#38bdf8;
+color:#0f172a;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+.section{
+background:#111827;
+padding:20px;
+margin:20px 0;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.4);
+}
+
+.cards{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.card{
+flex:1;
+min-width:200px;
+background:#1f2937;
+padding:15px;
+border-radius:10px;
+text-align:center;
+}
+
+form input, form textarea{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:8px;
+border:none;
+}
+
+form button{
+width:100%;
+padding:12px;
+background:#38bdf8;
+border:none;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+font-size:14px;
+color:#94a3b8;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+<h1>Shawnee Pressure Washing</h1>
+<p>Driveways • Houses • Decks • Fences</p>
+<p><strong>Call/Text: 785-409-9064</strong></p>
+<a class="btn" href="#book">Get a Free Quote</a>
+</div>
+
+<div class="container">
+
+<div class="section">
+<h2>Our Services</h2>
+<div class="cards">
+<div class="card">
+<h3>Driveways</h3>
+<p>Starting at $75</p>
+</div>
+<div class="card">
+<h3>House Washing</h3>
+<p>Starting at $150</p>
+</div>
+<div class="card">
+<h3>Decks & Fences</h3>
+<p>Starting at $100</p>
+</div>
+</div>
+</div>
+
+<div class="section" id="book">
+<h2>Book a Cleaning</h2>
+<form onsubmit="alert('Thanks! We will contact you soon.'); return false;">
+<input placeholder="Full Name" required>
+<input placeholder="Address in Shawnee area" required>
+<input placeholder="Phone Number" required>
+<textarea placeholder="What do you need cleaned?" required></textarea>
+<button type="submit">Request Quote</button>
+</form>
+</div>
+
+</div>
+
+<footer>
+Shawnee, Kansas Pressure Washing • 785-409-9064
+</footer>
+
+</body>
+</html>
